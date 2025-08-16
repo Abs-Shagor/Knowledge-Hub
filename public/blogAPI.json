@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Mastering React in 2025: A Complete Guide to Modern Web Development.",
+    "cover_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_TozCrLGDlqVc8FyLQ-BbXWARq0CJFuPqqg&s",
+    "author_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpD83xc7HfXgj4OGpO0riLvlaK6tmN8Z9heQ&s",
+    "author_name": "John Doe",
+    "post_date": "2025-08-01",
+    "reading_time": 6,
+    "hashtags": ["#React", "#WebDev", "#JavaScript"]
+  },
+  {
+    "id": 2,
+    "title": "AI Tools That Boost Productivity: Top Solutions to Work Smarter and Faster.",
+    "cover_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIXXa1Tp0DSP5CEHM8llu0bFgTIfmo-fr1oA&s",
+    "author_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYWp0OmII-aSAkhGve3xnmTqvbJon1vpeGuA&s",
+    "author_name": "Sarah Lee",
+    "post_date": "2025-07-28",
+    "reading_time": 5,
+    "hashtags": ["#AI", "#Productivity", "#Tech"]
+  },
+  {
+    "id": 3,
+    "title": "10 CSS Tricks Every Developer Should Know",
+    "cover_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdk38GX6ah7pRRimCUsui6aAtRayfDw23jbw&s",
+    "author_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYsgn400CDU_ag5H2-Eiv9F6bFCO3cVYnzww&s",
+    "author_name": "Michael Chen",
+    "post_date": "2025-08-10",
+    "reading_time": 7,
+    "hashtags": ["#CSS", "#Frontend", "#Tips"]
+  },
+  {
+    "id": 4,
+    "title": "Exploring Next.js 15 Features: What’s New and How to Use Them Effectively.",
+    "cover_img": "https://cdn-cjmik.nitrocdn.com/UjszoEMIGzQLBmRYICliaPmdTnvQlovN/assets/images/optimized/rev-8428f05/www.aalpha.net/wp-content/uploads/2021/05/typescript-over-javascript.png",
+    "author_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4vv6CB8HQZdjGo7hiWxWdsp5iqCcxMt_i-A&s",
+    "author_name": "Emma Brown",
+    "post_date": "2025-08-05",
+    "reading_time": 8,
+    "hashtags": ["#Nextjs", "#React", "#Web"]
+  },
+  {
+    "id": 5,
+    "title": "Why TypeScript is Taking Over JavaScript",
+    "cover_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Q3uDWMa5X6-aoIUyr6_tVPdKt5nb9bwEWQ&s",
+    "author_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJA-U9AkzUF1iqBCQFhqe9pXjZr3uhajD0Zw&s",
+    "author_name": "David Smith",
+    "post_date": "2025-07-20",
+    "reading_time": 6,
+    "hashtags": ["#TypeScript", "#JavaScript", "#Coding"]
+  },
+  {
+    "id": 6,
+    "title": "UI/UX Design Trends in 2025: Key Innovations Shaping the User Experience.",
+    "cover_img": "https://www.sstechsystem.com/wp-content/uploads/2024/12/UI-Design-Trends-for-2025.png",
+    "author_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNRTlKnhQq7XzDDPrLpAOZj14d-MMan-xGjw&s",
+    "author_name": "Sophia Martinez",
+    "post_date": "2025-08-12",
+    "reading_time": 4,
+    "hashtags": ["#Design", "#UIUX", "#Trends"]
+  },
+  {
+    "id": 7,
+    "title": "Building Scalable Backend with Node.js",
+    "cover_img": "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Fipbw4qmfn3tmbcthwhgh.png",
+    "author_img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRbzmlmmfTvvfYVCQQuVW2GW8fM2U_TI9Vow&s",
+    "author_name": "James Wilson",
+    "post_date": "2025-08-14",
+    "reading_time": 9,
+    "hashtags": ["#Nodejs", "#Backend", "#Scalability"]
+  }
+]
